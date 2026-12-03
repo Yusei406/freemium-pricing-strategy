@@ -1,0 +1,23 @@
+[
+  {
+    "filename": "ijio_replication_didapps.dta",
+    "size_bytes": 984167,
+    "sha256": "aad4f1c8eef5642ccc210c226d81ef61b4178ba4a763c67e5189db80b59e0b65",
+    "source": "https://doi.org/10.3886/E186201V1",
+    "acquisition": "User-supplied official download"
+  },
+  {
+    "filename": "ijio_replication_didapps.do",
+    "size_bytes": 5832,
+    "sha256": "363110ccd1d8803dc1ef951644e7d54660c9cbdd27d1dab784acd1065f1de309",
+    "source": "https://doi.org/10.3886/E186201V1",
+    "acquisition": "User-supplied official download"
+  },
+  {
+    "filename": "README.pdf",
+    "size_bytes": 101225,
+    "sha256": "d0ece032cf437a98f86d946844fa597e67ffda92170671efb923befb40be7956",
+    "source": "https://doi.org/10.3886/E186201V1",
+    "acquisition": "User-supplied official download"
+  }
+]

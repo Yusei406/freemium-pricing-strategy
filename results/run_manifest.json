@@ -1,0 +1,23 @@
+{
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "seed": 186201,
+  "input_sha256": "aad4f1c8eef5642ccc210c226d81ef61b4178ba4a763c67e5189db80b59e0b65",
+  "canonical_sha256": "7a9f0abeccfc3079bb5eeb18835ae64056cacc563cfaef0b22d7f013d5ce11a7",
+  "config_sha256": "0c9d1fe9d600837d433eaeac821541f57d9e1d3f53c9eaff4711c17f47e8310a",
+  "data_doi": "10.3886/E186201V1",
+  "analysis_code_sha256": {
+    "run_all.py": "c457ee14d016236175d22be73be13e032353598898621419b0a25ee2aca33daa",
+    "src/diagnostics.py": "b33b244f00285d0048c08b81890f829880a3cb5772e0f774897ffa97cb7cfc33",
+    "src/estimation.py": "3eeaf56b67b2f3805d3d2f7e2fe3a8902accfaff88653e8478730807341b9e2c",
+    "src/preprocess.py": "5fe832a20b35c0367200a2cf51bec86a5415b886d57d2a55a07041b214683669",
+    "src/reporting.py": "29157cc6933981aff1b3ca26903889fdef04761db113fb940e2ff6a59580483d",
+    "src/revenue.py": "0791931dc03be20cfe288ecca1de8ed9c2e40fce10648af7829cc9781cbd5057",
+    "src/visualization.py": "6dfd31e3a5d4519ea7d9f172670c8593ecb244c6eeb3152b2d76b0d6df3a1d7b"
+  }
+}

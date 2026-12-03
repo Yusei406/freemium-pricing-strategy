@@ -1,0 +1,22 @@
+{
+  "rows": 14400,
+  "series": 60,
+  "dates_min": "2021-01-06",
+  "dates_max": "2021-12-05",
+  "duplicate_keys": 0,
+  "missing": {
+    "norm_users": 0,
+    "norm_purch_users": 1745,
+    "norm_videos": 0
+  },
+  "zeros": {
+    "norm_users": 0,
+    "norm_purch_users": 0,
+    "norm_videos": 0
+  },
+  "common_pair_days": 5933,
+  "common_cells": 29,
+  "absent_common_cells": [
+    "NL_W2"
+  ]
+}

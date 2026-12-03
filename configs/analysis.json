@@ -1,0 +1,10 @@
+{
+  "seed": 186201,
+  "simulation_draws": 20000,
+  "hac_lag": 14,
+  "event_dates": {"DE":"2021-08-08","FR":"2021-08-08","GB":"2021-08-07","IT":"2021-08-08","NL":"2021-08-08","SE":"2021-05-06"},
+  "price_ratios": {"ALL":0.895,"W1":0.886,"W2":0.898,"W3":0.874,"W4":0.908,"W5":0.903},
+  "price_source": "Enache et al. (2023), Table 4 Panel A, rounded fixed-basket median changes; scenarios, not observed average transaction prices",
+  "windows": [30,60,90,120],
+  "event_bins_days": 30
+}

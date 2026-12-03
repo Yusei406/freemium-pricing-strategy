@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the original paper/data when using the analysis."
+title: "When Does Cutting Prices Pay Off? Replication and Revenue Sensitivity in Freemium Mobile Games"
+type: software
+repository-code: "https://github.com/Yusei406/freemium-pricing-strategy"
+authors:
+  - name: "freemium-pricing-strategy contributors"
+version: 1.1.0
+license: MIT
+references:
+  - type: article
+    title: "Demand for in-app purchases in mobile apps—A difference-in-difference approach"
+    authors:
+      - family-names: Enache
+        given-names: Andreea
+      - family-names: Friberg
+        given-names: Richard
+      - family-names: Wiklander
+        given-names: Magnus
+    year: 2023
+    doi: 10.1016/j.ijindorg.2023.102945
+    journal: International Journal of Industrial Organization
+    volume: 88
+  - type: data
+    title: "Demand for in-app purchases in mobile apps - A difference-in-difference approach"
+    authors:
+      - family-names: Enache
+        given-names: Andreea
+      - family-names: Friberg
+        given-names: Richard
+      - family-names: Wiklander
+        given-names: Magnus
+    year: 2023
+    doi: 10.3886/E186201V1

@@ -1,0 +1,178 @@
+{
+  "clean_environment_python": "3.12.16",
+  "test_count": 32,
+  "tests_passed": true,
+  "raw_stata_vs_derived_csv": [
+    {
+      "file": "arithmetic_flow_cell_effects.csv",
+      "rows": 29,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "arithmetic_revenue_sensitivity.csv",
+      "rows": 30,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "break_even.csv",
+      "rows": 6,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "country_effects.csv",
+      "rows": 18,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "cumulative_revenue_scenario.csv",
+      "rows": 30,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "elasticity_sensitivity.csv",
+      "rows": 18,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "event_study.csv",
+      "rows": 378,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "fee_sensitivity.csv",
+      "rows": 20,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "missingness.csv",
+      "rows": 120,
+      "max_abs_difference": 0.0,
+      "byte_identical": false,
+      "dtype_differences": [
+        "post"
+      ]
+    },
+    {
+      "file": "missingness_did.csv",
+      "rows": 2,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "normalization_check.csv",
+      "rows": 60,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "paired_effects.csv",
+      "rows": 18,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "panel_counts.csv",
+      "rows": 60,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "period_revenue.csv",
+      "rows": 120,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "pretrend_tests.csv",
+      "rows": 54,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "purchase_requirements.csv",
+      "rows": 30,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "ranges.csv",
+      "rows": 62,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "replication.csv",
+      "rows": 33,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "replication_audit.csv",
+      "rows": 18,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "revenue_curves.csv",
+      "rows": 606,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "revenue_robustness.csv",
+      "rows": 808,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "revenue_sensitivity.csv",
+      "rows": 300,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    },
+    {
+      "file": "robustness.csv",
+      "rows": 78,
+      "max_abs_difference": 0.0,
+      "byte_identical": true,
+      "dtype_differences": []
+    }
+  ],
+  "audit_matches": true,
+  "identical_png_count": 9,
+  "notebook_code_cells_executed": 3,
+  "comparison_tolerance": 1e-10,
+  "prior_release_empirical_tables_unchanged": 21,
+  "prior_release_figure_pixels_unchanged": 9,
+  "broken_local_links": [],
+  "note": "Same host, separately installed virtual environment. Integer/float indicator serialization is allowed; PDF timestamps are not compared. Original PDF bytes retained after verifying identical text and rendered pixels. Notebook executed with host IPython; kernel/UI not tested."
+}
